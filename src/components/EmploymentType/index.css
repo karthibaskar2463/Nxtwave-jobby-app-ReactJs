@@ -1,0 +1,13 @@
+.employment-type-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 20px;
+}
+.check-box {
+  height: 2vh;
+  width: 2w;
+  margin-right: 15px;
+  margin: 1px;
+}

@@ -1,0 +1,97 @@
+.job-link {
+  text-decoration: none;
+}
+.jobs-details-container {
+  min-height: 15vh;
+  width: 45vw;
+  background-color: #7e858e;
+  background-size: cover;
+  border-radius: 10px;
+  margin: 10px;
+  list-style-type: none;
+  text-decoration: none;
+}
+.item-container {
+  margin: 15px;
+}
+.logo-role-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 12vw;
+}
+.company-logo {
+  height: 7vh;
+  width: 5vw;
+  margin: 5px;
+}
+.title-ranting-container {
+  margin-left: 10px;
+}
+.job-title {
+  color: #ffffff;
+  font-size: 15px;
+  font-family: 'Roboto';
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 2px;
+  padding-bottom: 3px;
+}
+.rating-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 6vw;
+}
+.rating-icon {
+  height: 2vh;
+  width: 2vw;
+  color: yellow;
+}
+.rating-text {
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Roboto';
+  margin: 0px;
+}
+.location-jobtype-salary-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  min-width: 15vw;
+  margin-top: 5px;
+}
+.location-jobtype-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 15vw;
+}
+.types-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-width: 7vw;
+}
+.location-icon {
+  height: 3vh;
+  width: 2vw;
+  margin-right: 2px;
+  color: #ffffff;
+  margin-top: 8px;
+}
+.text {
+  color: #ffffff;
+  font-size: 12px;
+  font-family: 'roboto';
+  padding-bottom: 10px;
+}
+.horizondal-line {
+  color: #ffffff;
+  font-size: 2px;
+}
